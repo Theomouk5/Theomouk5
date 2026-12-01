@@ -1,5 +1,5 @@
 # 💫 About Me:
-👋 Hi! I'm Theo Moukilou, a 16-year-old high school student from France 🇫🇷  <br>💻 Passionate about **low-level programming** (C, ASM, Rust) and **full-stack web development**  <br>⚙️ I love building systems from scratch — from OS dev to backend APIs and interactive UIs  <br>🚀 Always learning, experimenting, and sharing my projects here on GitHub  <br>
+👋 Hi! I'm Theo Moukilou, a 17-year-old high school student from France 🇫🇷  <br>💻 Passionate about **low-level programming** (C, ASM, Rust) and **full-stack web development**  <br>⚙️ I love building systems from scratch — from OS dev to backend APIs and interactive UIs  <br>🚀 Always learning, experimenting, and sharing my projects here on GitHub  <br>
 
 
 ## 🌐 Socials:
